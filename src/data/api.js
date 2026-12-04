@@ -11,7 +11,7 @@ const data = {
         new: true,
         source: 'https://xyflow.com/strudel-flow',
         description:
-            'A visual drum machine and pattern sequencer built with Strudel and React Flow. Version 2.0 out now!',
+            'A visual drum machine and pattern sequencer built with Strudel and React Flow.',
     },
     xyflow: {
         title: 'xyflow',
